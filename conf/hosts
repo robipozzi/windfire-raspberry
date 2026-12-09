@@ -27,3 +27,6 @@ raspberry02
 
 [security_service]
 raspberry01
+
+[expenses_service]
+raspberry01
