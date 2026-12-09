@@ -49,6 +49,7 @@ ufw_rules:
     - { port: '8444', proto: tcp, from: "{{ raspberry02_ip }}", comment: Windfire Security from raspberry02 }
     - { port: '9000', proto: tcp, from: "{{ admin_ip }}",       comment: health check from admin laptop }
     - { port: '8445', proto: tcp, from: "{{ admin_ip }}",       comment: windfire-ui-react }
+    - { port: '8446', proto: tcp, from: "{{ admin_ip }}",       comment: windfire-expenses-backend }
   raspberry02:
     - { port: '22',   proto: tcp, from: "{{ admin_ip }}",       comment: SSH from admin laptop }
     - { port: '8081', proto: tcp, from: "{{ admin_ip }}",       comment: Windfire Restaurants Backend }
